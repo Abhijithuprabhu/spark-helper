@@ -27,9 +27,23 @@ The circuits are **really simulated**. Under the hood is a nodal-analysis solver
 - **Workshop shop**: spend your coins on board themes, wire colours and helpers
 - **3 save slots**, saved in your browser
 
-| Level map | Logic with switches |
+## Solved levels
+
+Spoilers! Each picture shows one working answer. There is usually more than one.
+
+| Level 5: Tiny Night-Light | Level 28: Fire Alarm |
 |---|---|
-| ![Level map](media/level-map.png) | ![Control Room level](media/control-room.png) |
+| ![An LED with a 220 ohm resistor glowing red](media/tiny-night-light.png) | ![A switch and a hot heat sensor in series make the buzzer sound](media/fire-alarm.png) |
+| A bare LED burns out. A 220 Ω resistor keeps the current safe. | The buzzer sounds only when the switch is on **and** it is hot. |
+
+| Level 18: Control Room | Level 34: Control Panel (final exam) |
+|---|---|
+| ![A master switch feeding a lamp, a fan and a buzzer](media/control-room.png) | ![A light sensor, OR, NOT and AND gates driving a transistor and a lamp](media/control-panel.png) |
+| A master switch, with A and B each controlling one more device. | Lamp = (dark OR S) AND NOT sleep. Sensors, three gates and a transistor. |
+
+| Press "Test it" and earn your stars | The level map |
+|---|---|
+| ![The Fixed it screen with two stars and coins](media/fixed-it.png) | ![Level map with chapters](media/level-map.png) |
 
 ## Who is it for?
 
