@@ -1,0 +1,25 @@
+<header class="top">
+  <button class="brand" id="brandBtn" data-act="map" aria-label="Go to the level map"></button>
+  <div class="stats">
+    <div class="seg" role="group" aria-label="Play mode">
+      <button data-mode="relaxed" aria-pressed="true">Relaxed</button>
+      <button data-mode="timed" aria-pressed="false">Timed</button>
+    </div>
+    <div class="chip" title="Coins"><span id="coinIc"></span><b id="coins">0</b></div>
+    <div class="chip" title="Stars"><span id="starIc"></span><b id="starsN">0</b></div>
+    <div class="rank" id="rank">Rookie</div>
+    <button class="btn dark" id="shopBtn" data-act="shop">Shop</button>
+    <button class="iconbtn" id="glossBtn" data-act="glossary" aria-label="Glossary: every part and idea explained" title="Glossary"></button>
+    <button class="iconbtn" id="saveBtn" data-act="savemenu" aria-label="Save games and backup"></button>
+    <button class="iconbtn" id="soundBtn" data-act="sound" aria-label="Sound on or off" aria-pressed="true"></button>
+    <button class="iconbtn" data-act="help" aria-label="How to play">?</button>
+  </div>
+</header>
+<main>
+  <section id="screenMap"></section>
+  <section id="screenLevel" hidden></section>
+  <section id="screenShop" hidden></section>
+</main>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="modal" id="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
