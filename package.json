@@ -7,5 +7,12 @@
     "build": "node build.js",
     "test": "node test/engine.test.js && node test/ch4.test.js",
     "test:browser": "npm run build && python test/browser/routing_all_levels.py && python test/browser/saves_and_placement.py && python test/browser/bends_zoom_parts.py && python test/browser/hints_tips_playground.py"
+  },
+  "license": "MIT",
+  "author": "Abhijithuprabhu",
+  "homepage": "https://abhijithuprabhu.github.io/spark-helper/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abhijithuprabhu/spark-helper.git"
   }
 }
